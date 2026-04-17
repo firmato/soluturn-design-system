@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "system": "Soluturn",
+    "family": "layout"
+  },
+  "tokens": [
+    { "name": "content", "value": "586px", "description": "Reading-focused content width." },
+    { "name": "wide", "value": "1200px", "description": "Wide shell and gallery width." }
+  ]
+}

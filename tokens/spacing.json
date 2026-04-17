@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "system": "Soluturn",
+    "family": "spacing"
+  },
+  "tokens": [
+    { "name": "30", "value": "0.5rem", "description": "Tight UI spacing." },
+    { "name": "40", "value": "0.875rem", "description": "Compact UI spacing." },
+    { "name": "50", "value": "1.75rem", "description": "Default component and section gap." },
+    { "name": "60", "value": "2.625rem", "description": "Expanded section spacing." },
+    { "name": "70", "value": "3.5rem", "description": "Large section spacing." },
+    { "name": "80", "value": "5.25rem", "description": "Hero and major break spacing." }
+  ]
+}

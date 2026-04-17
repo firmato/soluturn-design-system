@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "system": "Soluturn",
+    "family": "colors"
+  },
+  "tokens": [
+    { "name": "base", "value": "#ffffff", "description": "Primary light surface." },
+    { "name": "contrast", "value": "#3b3b3b", "description": "Primary contrast text and dark UI tone." },
+    { "name": "primary", "value": "#000000", "description": "Highest-emphasis neutral." },
+    { "name": "secondary", "value": "#000000", "description": "Supporting dark neutral." },
+    { "name": "tertiary", "value": "#c6c6c6", "description": "Soft divider and border neutral." },
+    { "name": "accent-purple", "value": "#681DB7", "description": "Primary brand accent." },
+    { "name": "accent-teal", "value": "#05A695", "description": "Reserved accent for secondary emphasis." },
+    { "name": "accent-red", "value": "#D10000", "description": "Error and alert accent." },
+    { "name": "accent-yellow", "value": "#EB9B00", "description": "Warning and highlight accent." },
+    { "name": "accent-green", "value": "#008258", "description": "Success accent." }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "system": "Soluturn",
+    "description": "Combined public design token export."
+  },
+  "includes": {
+    "colors": "./colors.json",
+    "spacing": "./spacing.json",
+    "typography": "./typography.json",
+    "layout": "./layout.json",
+    "radius": "./radius.json"
+  }
+}

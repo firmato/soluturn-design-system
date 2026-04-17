@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "system": "Soluturn",
+    "family": "typography"
+  },
+  "fontFamilies": [
+    { "name": "system-font", "value": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen-Sans,Ubuntu,Cantarell,\"Helvetica Neue\",sans-serif" },
+    { "name": "bricolage-grotesque", "value": "\"Bricolage Grotesque\", sans-serif" }
+  ],
+  "fontSizes": [
+    { "name": "x-small", "value": "0.625rem", "label": "Micro Medium" },
+    { "name": "small", "value": "0.75rem", "label": "Micro Large" },
+    { "name": "medium", "value": "1rem", "label": "Body Medium" },
+    { "name": "large", "value": "1.25rem", "label": "Title Small" },
+    { "name": "x-large", "value": "2rem", "label": "Title Large" },
+    { "name": "xx-large", "value": "2.5rem", "label": "Display Medium" },
+    { "name": "xxx-large", "value": "3.5rem", "label": "Display X Large" }
+  ],
+  "defaults": {
+    "bodyFontFamily": "bricolage-grotesque",
+    "bodyFontSize": "medium",
+    "bodyLineHeight": "1.555555556"
+  }
+}

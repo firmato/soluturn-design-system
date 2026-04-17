@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "system": "Soluturn",
+    "family": "radius"
+  },
+  "tokens": [
+    { "name": "button", "value": "8px", "description": "Primary component rounding." },
+    { "name": "avatar", "value": "999px", "description": "Full pill or avatar rounding." }
+  ]
+}
